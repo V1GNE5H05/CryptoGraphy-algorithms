@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptology Techniques</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-info">
+                <label class="header-text" style="padding-left: 10px;">Cryptology Techniques</label>
+                <label class="header-name" style="font-size: 18px; padding-left: 10px;">Vigneshwaran K</label>
+            </div>
+            <div class="menu">
+                <label>⁝</label>
+            </div>
+        </div>
+
+        <div class="body">
+            <div class="cipher-list" aria-label="Cipher selection">
+                <div class="cipher-box" id="affineCard" role="button" tabindex="0" aria-label="Select Affine cipher">
+                    <span class="cipher-title">affine cipher</span>
+                </div>
+                <div class="cipher-box" id="vigenereCard" role="button" tabindex="0" aria-label="Select Vigenere cipher">
+                    <span class="cipher-title">vigenere cipher</span>
+                </div>
+                <div class="cipher-box" id="playfairCard" role="button" tabindex="0" aria-label="Select Playfair cipher">
+                    <span class="cipher-title">playfair cipher</span>
+                </div>
+            </div>
+
+            <div class="cipher-form" aria-label="Cipher form">
+                <div class="cipher-row">
+                    <input id="plainText" class="cipher-input" type="text" placeholder="Plain text" disabled>
+                    <select id="modeSelect" class="cipher-select" disabled>
+                        <option value="encrypt" selected>Encrypt</option>
+                        <option value="decrypt">Decrypt</option>
+                    </select>
+                </div>
+                <input id="keyText" class="cipher-input" type="text" placeholder="Key a" disabled>
+                <input id="keyText2" class="cipher-input" type="text" placeholder="Key b" disabled>
+                <button id="encryptBtn" class="cipher-button" type="button" disabled>Encrypt</button>
+
+                <div id="cipherOutputWrap" class="cipher-output is-hidden">
+                    <textarea id="cipherText" class="cipher-textarea" placeholder="Cipher text" readonly></textarea>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
